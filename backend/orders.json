@@ -1,0 +1,62 @@
+[
+    {
+        "id": "CUS-A7F92664",
+        "name": "tarun",
+        "whatsapp": "74183998882",
+        "pant_type": "denim",
+        "description": "custom",
+        "deadline": "1/02/26",
+        "reference": "CUS-A7F92664.jpg",
+        "status": "Completed",
+        "quotation": 44444.0,
+        "created_at": "2026-08-30T18:20:17.121296"
+    },
+    {
+        "id": "CUS-4C20AC24",
+        "name": "lionel messi",
+        "whatsapp": "1234567890",
+        "pant_type": "Jeans",
+        "description": "ronaldo on my legs",
+        "deadline": "2026-12-18",
+        "reference": "CUS-4C20AC24",
+        "status": "Completed",
+        "quotation": null,
+        "created_at": "2026-08-30T20:52:40.058777"
+    },
+    {
+        "id": "CUS-89607BC6",
+        "name": "oviya",
+        "whatsapp": "1111111111111",
+        "pant_type": "Jeans",
+        "description": "bigg boss",
+        "deadline": "2026-07-31",
+        "reference": null,
+        "status": "Completed",
+        "quotation": 14000.0,
+        "created_at": "2026-08-30T21:10:33.603262"
+    },
+    {
+        "id": "CUS-C98DBC59",
+        "name": "kalavathi",
+        "whatsapp": "2222222222222",
+        "pant_type": "Trousers",
+        "description": "dsu",
+        "deadline": "2026-08-28",
+        "reference": null,
+        "status": "Completed",
+        "quotation": 44221.0,
+        "created_at": "2026-08-30T21:12:11.151820"
+    },
+    {
+        "id": "CUS-D8474CFF",
+        "name": "iii",
+        "whatsapp": "99999999999",
+        "pant_type": "Cargo Pants",
+        "description": "like",
+        "deadline": "2026-08-26",
+        "reference": null,
+        "status": "New",
+        "quotation": null,
+        "created_at": "2026-08-30T21:57:34.900807"
+    }
+]
